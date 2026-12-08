@@ -1,71 +1,60 @@
-# Hi, I'm Jaisurya Rajasekhar
+# Hi, I'm Jaisurya Rajasekhar 👋
 
-I’m exploring technology through **testing, automation, and real project workflows**.
+**SDET | Test Automation, AI-Driven QA & Quality Engineering**
 
-I may not describe myself as a developer first. My main interest is understanding how applications behave, how user flows break, and how testing can make a product more reliable.
-
-## About Me
-
-- Interested in QA, automation, and product quality
-- Learning by working with real projects and real test flows
-- Exploring how frontend, backend, APIs, and user journeys connect
-- Focused on becoming more confident with GitHub and testing tools
-- I enjoy asking questions, debugging issues, and understanding the reason behind failures
-
-## What I'm Learning and Working On
-
-- End-to-end testing with Playwright
-- Unit and component testing with Vitest
-- Smoke and performance-style checks with k6
-- GitHub, version control, and project organization
-
-## Tools and Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
-  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
-
-## Areas I Like Exploring
-
-- Writing and understanding test cases
-- Checking important user journeys from start to finish
-- Debugging failed tests and understanding why they fail
-- API and frontend smoke testing
-- Making test flows easier to run and maintain
-- Learning from real codebases instead of only tutorials
-
-## My Approach
-
-I believe learning does not need to be perfect from day one.
-
-I prefer to start simple, understand clearly, improve consistently, and keep moving forward. This GitHub profile is part of that journey.
-
-## Current Focus
-
-Right now, I am focused on improving my skills in:
-
-- Test automation
-- Playwright E2E testing
-- k6 smoke tests
-- Reading and understanding project structure
-- Writing clearer documentation
-- Building confidence with GitHub and real-world QA practices
-
-## Connect With Me
-
-- LinkedIn: www.linkedin.com/in/jaisuryar
-- Email: jaisurya@sparkouttech.com
+I focus on building reliable, maintainable test automation and modernizing quality workflows with AI. From end-to-end user journeys and performance checks to AI-assisted test generation and CI/CD pipelines, I treat testing as an engineering discipline that helps teams ship faster with confidence.
 
 ---
 
+## 🎯 Core SDET Focus
+
+- **End-to-End Automation:** Designing reliable browser test suites for critical user flows with **Playwright** and **TypeScript**
+- **AI-Assisted Test Engineering:** Using **Playwright MCP** and AI workflows for faster test authoring, exploratory testing, and intelligent failure triage
+- **CI/CD & Continuous Testing:** Integrating automated test suites and AI-assisted quality checks into **GitHub Actions** pipelines for rapid PR feedback
+- **Component & Unit Testing:** Validating frontend logic and UI behavior using **Vitest**
+- **Performance & Smoke Testing:** Building lightweight load and smoke checks with **k6** to catch regressions early
+- **Root-Cause Analysis:** Debugging flaky tests, tracing failures across frontend, APIs, and backend layers, and turning defects into reproducible coverage
+
+---
+
+## 🛠️ Tech Stack
+
+**Test Automation & Performance**
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+
+**AI & CI/CD**
+
+![Playwright MCP](https://img.shields.io/badge/Playwright_MCP-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AI-Assisted QA](https://img.shields.io/badge/AI--Assisted_QA-6C47FF?style=flat-square)
+![CI/CD with AI](https://img.shields.io/badge/CI%2FCD_with_AI-0F172A?style=flat-square)
+
+**Languages & Application Stack**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
+**Tooling & Version Control**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+
+---
+
+## 💡 Engineering Mindset
+
+- **Test the system, not just the happy path:** Understand how frontend, APIs, and data flows interact so edge cases are caught before users hit them.
+- **Automate smarter with AI:** Use AI tools and MCP workflows to remove repetitive QA overhead while keeping human engineering judgment at the center.
+- **Clarity over complexity:** Keep test suites clean, deterministic, and well-documented so any engineer can trust the signal.
+
+---
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaisuryar)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jaisurya@sparkouttech.com)
